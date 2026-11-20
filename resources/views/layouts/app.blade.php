@@ -11,9 +11,8 @@ yang mudah.">
 <div class="top-note">Pilihan sederhana. Belanja lebih nyaman.</div> 
 <header class="site-header"> 
 <nav class="container nav" aria-label="Navigasi utama"> 
-<a class="brand" href="{{ route('shop.index') }}"> 
-<span class="brand-mark" aria-hidden="true">↗</span>ruangbelanja<span style="color:#7aa487">.</span></a><a 
-href="{{ route('shop.index') }}" @if(request()->routeIs('shop.*')) aria-current="page" @endif>Jelajahi Produk</a> 
+<a class="brand" href="{{ url('/') }}">
+<span class="brand-mark" aria-hidden="true">↗</span>ruangbelanja<span style="color:#7aa487">.</span></a><a href="{{ url('/') }}">Jelajahi Produk</a> 
 @auth @if(auth()->user()->role==='customer')@if(Route::has('cart.index'))<a href="{{ route('cart.index') }}" 
 @if(request()->routeIs('cart.*')) aria-current="page" @endif>Keranjang ({{ array_sum(session('cart',[])) }})</a>@endif 
 @if(Route::has('orders.index')) 
