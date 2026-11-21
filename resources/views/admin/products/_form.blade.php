@@ -11,10 +11,10 @@
 }}</textarea> 
 </label> 
 <label>Harga<input class="input" type="number" min="0" step="0.01" name="price" value="{{ old('price',$product
->price??0) }}" required> 
+->price??0) }}" required> 
 </label> 
 <label>Gambar<input class="input" type="file" name="image" accept="image/*"> 
 </label> 
 <label> 
 <input type="checkbox" name="is_active" value="1" @checked(old('is_active',$product->is_active??true))> Aktif</label> 
-<button class="btn">Simpan</button> 
+<button class="btn">Simpan</button>
