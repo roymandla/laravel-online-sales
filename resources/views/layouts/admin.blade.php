@@ -6,7 +6,7 @@ asset('css/store.css') }}"></head><body>
 @foreach([['admin.dashboard','Ringkasan'],['admin.categories.index','Kategori'],['admin.products.index','Produk'],['admin.stock.i
 ndex','Stok & Barang Masuk'],['admin.shipping.index','Ekspedisi'],['admin.orders.index','Transaksi']] as 
 [$route,$label])@if(Route::has($route))<a href="{{ route($route) }}" @if(request()
->routeIs($route==='admin.dashboard'?$route:str_replace('.index','.*',$route))) aria-current="page" @endif>{{ $label 
+->routeIs($route==='admin.dashboard'?$route:str_replace('.index','.*',$route))) aria-current="page" @endif>{{ $label 
 }}</a>@endif 
 @endforeach 
 <a href="{{ route('shop.index') }}">↗ Lihat Toko</a><form method="POST" action="{{ route('logout') }}">@csrf<button 
